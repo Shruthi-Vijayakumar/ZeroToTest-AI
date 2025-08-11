@@ -1,6 +1,6 @@
 import { HomePage } from "./HomePage";
 
-// pages/LoginPage.js
+//pages/LoginPage.js
 export class LoginPage extends HomePage{
     constructor(page) {
         super(page)
