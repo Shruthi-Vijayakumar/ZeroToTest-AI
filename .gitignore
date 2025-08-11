@@ -1,0 +1,22 @@
+
+# Playwright
+
+# Node.js dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+trace.zip
+*.zip
+
+
+# Logs
+logs/
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
